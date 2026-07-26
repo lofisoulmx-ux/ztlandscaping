@@ -1,0 +1,10 @@
+/* Premium dark-residence hero and true transparent logo */
+.hero-image {
+  background-image: url("https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=2200&q=90");
+  filter: saturate(.55) brightness(.66);
+}
+
+.brand img,
+footer img {
+  mix-blend-mode: normal;
+}
